@@ -49,7 +49,7 @@ No external libraries required!
 🚀 Getting Started
 
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/alzabirrakin/number-guessing-game/tree/main
 2. Navigate to the project folder
 cd YOUR-REPOSITORY
 3. Run the game
